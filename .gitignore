@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-ssr
+*.local
+src/wasm
+wasm/target
+wasm/pkg
+.DS_Store
+*.log
